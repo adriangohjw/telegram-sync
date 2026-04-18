@@ -30,7 +30,7 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260404.1",
     "@types/bun": "^1.3.11",
-    "@types/node": "^25.5.2",
+    "@types/node": "^25.6.0",
     "@typescript/native-preview": "^7.0.0-dev.20260403.1",
     "dotenv": "^17.4.0",
     "oxfmt": "^0.43.0",
